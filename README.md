@@ -1,2 +1,2 @@
 # ctci-qs
-cracking the coding interview quesitons
+cracking the coding interview questions
